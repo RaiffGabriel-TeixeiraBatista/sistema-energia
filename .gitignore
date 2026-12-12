@@ -1,0 +1,9 @@
+# compilado e arquivos do Eclipse
+target/
+bin/
+.settings/
+.classpath
+.project
+
+# senha real do banco (use db.properties.example como modelo)
+energia-app/src/main/resources/db.properties
